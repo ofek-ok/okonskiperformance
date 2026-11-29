@@ -1,8 +1,12 @@
 "use client";
 
 import React from "react";
+import { usePathname } from "next/navigation";
 
 export default function FloatingWhatsApp() {
+  const pathname = usePathname();
+  if (pathname === "/connect") return null;
+
   return (
     <a
       href="https://wa.me/972555172571"
