@@ -20,6 +20,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
+  verification: {
+    google: "09H8Fp9j_pBV_iTESnpnVpzSltRdGzM-1pJWfLb2Cas",
+  },
   title: "Okonski Performance | ספורטתרפיה, שיקום והתאוששות באזור השרון והמרכז",
   description:
     "Okonski Performance בהובלת אופק אוקונסקי — ספורטתרפיה וטיפול גופני אישי באזור השרון והמרכז: טיפול בכאבים, בעיות אורטופדיות ושריר-שלד, שיקום פציעות ספורט, עיסויים, עיסוי ספורט, דיקור מערבי, כוסות רוח ורפואה משלימה.",
