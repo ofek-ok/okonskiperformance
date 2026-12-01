@@ -40,7 +40,7 @@ export const CONNECT_LINKS: ConnectLinkItem[] = [
   {
     id: "website",
     title: "האתר הרשמי",
-    url: "https://okonskiperformance.vercel.app",
+    url: "https://www.okonskiperformance.com",
     icon: "website",
     enabled: true,
     order: 1,
