@@ -22,6 +22,9 @@ export const metadata: Metadata = {
   },
   verification: {
     google: "09H8Fp9j_pBV_iTESnpnVpzSltRdGzM-1pJWfLb2Cas",
+    other: {
+      "msvalidate.01": "47FDDCB7AA1717EAF9517BCA1E703027",
+    },
   },
   title: "Okonski Performance | ספורטתרפיה, שיקום והתאוששות באזור השרון והמרכז",
   description:
