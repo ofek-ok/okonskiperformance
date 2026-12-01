@@ -84,6 +84,7 @@ export default function Footer() {
         <div className="flex flex-col-reverse md:flex-row justify-between items-start md:items-center pt-8 border-t border-white/[0.08] text-sm text-[#A7AAB4] gap-6 md:gap-4 text-right">
           <p>&copy; {new Date().getFullYear()} Okonski Performance. All rights reserved.</p>
           <nav aria-label="קישורי תחתית ומשפטי" className="flex flex-wrap justify-start gap-x-6 gap-y-3">
+            <Link href="/blog" className="hover:text-[#F4F6F9]">בלוג ומאמרים</Link>
             <Link href="/vision" className="hover:text-[#F4F6F9]">חזון ומדיניות</Link>
             <Link href="/vision#policy" className="hover:text-[#F4F6F9]">מדיניות ביטול</Link>
             <Link href="/privacy" className="hover:text-[#F4F6F9]">מדיניות פרטיות</Link>

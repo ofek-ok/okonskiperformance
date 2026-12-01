@@ -40,6 +40,7 @@ export default function Navbar() {
     { href: "/#treatment", label: "תהליך הטיפול" },
     { href: "/#about", label: "מי אני" },
     { href: "/#faq", label: "שאלות נפוצות" },
+    { href: "/blog", label: "בלוג" },
     { href: "/vision", label: "חזון ומדיניות" },
   ];
 
