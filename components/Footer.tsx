@@ -26,7 +26,7 @@ export default function Footer() {
               />
             </Link>
             <p className="text-xs text-[#A7AAB4] font-normal mt-1">
-              טיפול גופני, התאוששות ושיפור יכולת
+              טיפול גופני, התאוששות ושיפור יכולת · אזור השרון והמרכז
             </p>
           </div>
 

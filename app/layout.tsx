@@ -13,24 +13,69 @@ export const viewport: Viewport = {
   themeColor: "#0E1116",
 };
 
+const SITE_URL = "https://www.okonskiperformance.com";
+
 export const metadata: Metadata = {
-  title: "Okonski Performance | טיפול ספורטיבי, שיקום והתאוששות",
+  metadataBase: new URL(SITE_URL),
+  alternates: {
+    canonical: "/",
+  },
+  title: "Okonski Performance | ספורטתרפיה, שיקום והתאוששות באזור השרון והמרכז",
   description:
-    "Okonski Performance מציעה טיפול גופני אישי לספורטאים, למתאמנים ולאנשי קריירה. כאב ופציעה, התאוששות ושיפור יכולת. הצטרפו לרשימת העדכונים.",
+    "Okonski Performance בהובלת אופק אוקונסקי — ספורטתרפיה וטיפול גופני אישי באזור השרון והמרכז. שיקום מפציעות וכאבים, עיסוי ספורט, דיקור מערבי, כוסות רוח, תחזוקה ושיפור ביצועים.",
+  keywords: [
+    "Okonski Performance",
+    "אופק אוקונסקי",
+    "ספורטתרפיה",
+    "ספורטתרפיה בשרון",
+    "ספורטתרפיה במרכז",
+    "ספורטתרפיסט בשרון",
+    "ספורטתרפיסט במרכז",
+    "שיקום פציעות ספורט",
+    "טיפול בכאבים",
+    "עיסוי ספורט",
+    "דיקור מערבי",
+    "כוסות רוח",
+    "תחזוקה והתאוששות",
+    "שיפור תנועה וביצועים",
+  ],
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
   icons: {
     icon: "/logo-official.png",
     apple: "/logo-official.png",
   },
   openGraph: {
-    title: "Okonski Performance",
-    description: "הגוף שלך חייב לעמוד בקצב שלך.",
+    title: "Okonski Performance | ספורטתרפיה ושיקום באזור השרון והמרכז",
+    description:
+      "טיפול גופני אישי, שיקום מפציעות וכאבים, תחזוקה והתאוששות ושיפור ביצועים באזור השרון והמרכז בהובלת אופק אוקונסקי.",
+    url: SITE_URL,
+    siteName: "Okonski Performance",
     locale: "he_IL",
     type: "website",
+    images: [
+      {
+        url: "/method-treatment.jpg",
+        width: 1376,
+        height: 768,
+        alt: "Okonski Performance — ספורטתרפיה ושיקום באזור השרון והמרכז",
+      },
+    ],
   },
   twitter: {
-    card: "summary",
-    title: "Okonski Performance | טיפול ספורטיבי, שיקום והתאוששות",
-    description: "טיפול גופני אישי לספורטאים, למתאמנים ולאנשי קריירה.",
+    card: "summary_large_image",
+    title: "Okonski Performance | ספורטתרפיה ושיקום באזור השרון והמרכז",
+    description:
+      "טיפול גופני אישי לספורטאים, למתאמנים ולאנשי קריירה באזור השרון והמרכז.",
+    images: ["/method-treatment.jpg"],
   },
 };
 
