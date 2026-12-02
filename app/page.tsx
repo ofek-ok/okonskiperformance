@@ -23,6 +23,13 @@ const structuredData = [
       "ספורטתרפיה וטיפול גופני אישי באזור השרון והמרכז בהובלת אופק אוקונסקי: שיקום פציעות וכאבים, תחזוקה והתאוששות, ושיפור תנועה וביצועים.",
     telephone: "+972-55-517-2571",
     email: "okonski.preformance@gmail.com",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "אהוד מנור 9",
+      addressLocality: "כפר סבא",
+      addressRegion: "אזור השרון והמרכז",
+      addressCountry: "IL",
+    },
     areaServed: [
       { "@type": "AdministrativeArea", name: "אזור השרון" },
       { "@type": "AdministrativeArea", name: "אזור המרכז" },
